@@ -1,0 +1,16 @@
+# Sources: Michigan Advance, Nov 4, 2026 (U.S. House results); AP call via NPR/Fox (U.S. Senate)
+H|1|Jack Bergman|R|continuing
+H|2|John Moolenaar|R|continuing
+H|3|Hillary Scholten|D|continuing
+H|4|Sean McCann|D|new
+H|5|Tim Walberg|R|continuing
+H|6|Debbie Dingell|D|continuing
+H|7|William Lawrence|D|new
+H|8|Kristen McDonald Rivet|D|continuing
+H|9|Lisa McClain|R|continuing
+H|10|Christina Hines|D|new
+H|11|Jeremy Moss|D|new
+H|12|Rashida Tlaib|D|continuing
+H|13|Donavan McKinney|D|new
+S|Statewide|Elissa Slotkin|D|continuing
+S|Statewide|Abdul El-Sayed|D|new

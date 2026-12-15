@@ -1,0 +1,151 @@
+# Source: MultiState, Michigan roster "from January 2027", page updated December 6, 2026
+# https://www.multistate.us/elections/state/michigan
+# chamber|district|name|party|2026 status
+H|1|Tyrone Carter|D|Re-elected
+H|2|Joanna Whaley|D|New member
+H|3|Alabas Farhat|D|Re-elected
+H|4|Regina Ross|D|New member
+H|5|Candace Calloway|D|New member
+H|6|Melanie Macey|D|New member
+H|7|Tonya Phillips|D|Re-elected
+H|8|Chris Gilmer-Hill|D|New member
+H|9|Willie Burton|D|New member
+H|10|Veronica Paiz|D|Re-elected
+H|11|Kimberly Fisher|D|New member
+H|12|Kimberly Edwards|D|Re-elected
+H|13|Mai Xiong|D|Re-elected
+H|14|Mike McFall|D|Re-elected
+H|15|Jalal Abdallah|D|New member
+H|16|Stephanie Young|D|Re-elected
+H|17|Laurie Pohutsky|D|Re-elected
+H|18|Kelly Garrett|D|New member
+H|19|Samantha Steckloff|D|Re-elected
+H|20|Noah Arbit|D|Re-elected
+H|21|Kelly Breen|D|Re-elected
+H|22|Lisa McIntyre|D|New member
+H|23|Jason Morgan|D|Re-elected
+H|24|Ranjeev Puri|D|Re-elected
+H|25|Peter Herzberg|D|Re-elected
+H|26|Dylan Wegela|D|Re-elected
+H|27|Jaime Churches|D|Changed party
+H|28|Sherry A. Berecz|D|Changed party
+H|29|Jim DeSana|R|Re-elected
+H|30|Will Bruck|R|Re-elected
+H|31|Shannon Dare Wayne|D|New member
+H|32|Jimmie Wilson|D|Re-elected
+H|33|Morgan Foreman|D|Re-elected
+H|34|Nancy Jenkins-Arno|R|Re-elected
+H|35|Jennifer Wortz|R|Re-elected
+H|36|Steve Carra|R|Re-elected
+H|37|Brad Paquette|R|Re-elected
+H|38|Joey Andrews|D|Re-elected
+H|39|Pauline Wendzel|R|Re-elected
+H|40|Matt Longjohn|D|Re-elected
+H|41|Jen Strebs|D|New member
+H|42|Matt Hall|R|Re-elected
+H|43|Rachelle Smit|R|Re-elected
+H|44|Jim Haadsma|D|Changed party
+H|45|Sarah Lightner|R|Re-elected
+H|46|Jan Maino|D|Changed party
+H|47|Carrie Rheingans|D|Re-elected
+H|48|Jennifer Conlin|D|Re-elected
+H|49|Ann Bollin|R|Re-elected
+H|50|Jason Woolford|R|Re-elected
+H|51|Matt Maddock|R|Re-elected
+H|52|Mike Harris|R|Re-elected
+H|53|Brenda Carter|D|Re-elected
+H|54|Sarah Pounds|D|Changed party
+H|55|Alex Hawkins|D|Changed party
+H|56|Sharon MacDonell|D|Re-elected
+H|57|Thomas Turner|D|Changed party
+H|58|Katrina Manetta|D|Changed party
+H|59|Sylvia Grot|R|New member
+H|60|Joe Aragona|R|Re-elected
+H|61|Denise Mentzer|D|Re-elected
+H|62|Alicia St. Germaine|R|Re-elected
+H|63|Pamela Hornberger|R|New member
+H|64|Joe Pavlov|R|Re-elected
+H|65|Jaime Greene|R|Re-elected
+H|66|Josh Schriver|R|Re-elected
+H|67|Phil Green|R|Re-elected
+H|68|Matt Schlinker|D|Changed party
+H|69|Jasper Martus|D|Re-elected
+H|70|Cynthia Neeley|D|Re-elected
+H|71|Brian BeGole|R|Re-elected
+H|72|Mike Mueller|R|Re-elected
+H|73|Julie Brixie|D|Re-elected
+H|74|Harold A. Pope|D|New member
+H|75|Penelope Tsernoglou|D|Re-elected
+H|76|Angela Witwer|D|Re-elected
+H|77|Emily Dievendorf|D|Re-elected
+H|78|Brandon L. Strong|R|New member
+H|79|Angela Rigas|R|Re-elected
+H|80|Lily Cheng-Schulting|D|New member
+H|81|Stephen Wooden|D|Re-elected
+H|82|Kristian Grant|D|Re-elected
+H|83|John Fitzgerald|D|Re-elected
+H|84|Khristian Silvis|D|New member
+H|85|Brad Slagh|R|Re-elected
+H|86|Joseph McClusky|D|Changed party
+H|87|Will Snyder|D|Re-elected
+H|88|Greg VanWoerkom|R|Re-elected
+H|89|Joe Moss|R|New member
+H|90|Lynn Afendoulis|R|New member
+H|91|Pat Outman|R|Re-elected
+H|92|Jerry Neyer|R|Re-elected
+H|93|Tim Kelly|R|Re-elected
+H|94|Amos O'Neal|D|Re-elected
+H|95|Bill G. Schuette|R|Re-elected
+H|96|Timmy Beson|R|Re-elected
+H|97|Briar Bearss|R|New member
+H|98|Greg Alexander|R|Re-elected
+H|99|Mike Hoadley|R|Re-elected
+H|100|Tom Kunse|R|Re-elected
+H|101|Jaxon Deur|R|New member
+H|102|Curt VanderWall|R|Re-elected
+H|103|Betsy Coffia|D|Re-elected
+H|104|John R. Roth|R|New member
+H|105|Ken Borton|R|Re-elected
+H|106|Cam Cavitt|R|Re-elected
+H|107|Parker Fairbairn|R|Re-elected
+H|108|Larry Johnson|R|New member
+H|109|Anna Aho Rink|D|Changed party
+H|110|Greg Markkanen|R|Re-elected
+S|1|Justin Onwenu|D|New member
+S|2|Abbas Alawieh|D|New member
+S|3|John Conyers III|D|New member
+S|4|Darrin Camilleri|D|Re-elected
+S|5|Matt Koleszar|D|New member
+S|6|Mary Cavanagh|D|Re-elected
+S|7|Jason Hoskins|D|New member
+S|8|Dayna Polehanki|D|New member
+S|9|Theresa Brooks|D|Changed party
+S|10|Natalie Price|D|New member
+S|11|Veronica Klinefelt|D|Re-elected
+S|12|Kevin Hertel|D|Re-elected
+S|13|Sean Carlson|D|New member
+S|14|Sue Shink|D|Re-elected
+S|15|Felicia Brabec|D|New member
+S|16|Joe Bellino|R|Re-elected
+S|17|Jonathan Lindsey|R|Re-elected
+S|18|Thomas Albert|R|Re-elected
+S|19|Julie Rogers|D|New member
+S|20|Chris Moraitis|R|New member
+S|21|Sarah Anthony|D|Re-elected
+S|22|Mike Murphy|R|New member
+S|23|Donni Steele|R|New member
+S|24|Doug Wozniak|R|New member
+S|25|Andrew Beeler|R|New member
+S|26|Matt Bierlein|R|New member
+S|27|John Cherry|D|Re-elected
+S|28|Rashida Harrison|D|New member
+S|29|Abbie Groff-Blaszak|D|New member
+S|30|Carol Glanville|D|Changed party
+S|31|John Wetzel|R|New member
+S|32|Rebecca Amidon|D|Changed party
+S|33|Gina Johnsen|R|New member
+S|34|Roger Hauck|R|Re-elected
+S|35|Chedrick Greene|D|Re-elected
+S|36|Michele Hoitenga|R|Re-elected
+S|37|John Damoose|R|Re-elected
+S|38|Dave Prestin|R|New member

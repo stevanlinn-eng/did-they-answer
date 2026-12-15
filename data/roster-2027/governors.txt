@@ -1,0 +1,52 @@
+# Source: MultiState governors page ("Governor | Party | In office since"), viewed December 14, 2026
+# https://www.multistate.us/elections/governors
+Alabama|AL|Tommy Tuberville|R|new
+Alaska|AK|Jonathan Kreiss-Tomkins|D|new
+Arizona|AZ|Katie Hobbs|D|2023
+Arkansas|AR|Sarah Huckabee Sanders|R|2023
+California|CA|Xavier Becerra|D|new
+Colorado|CO|Phil Weiser|D|new
+Connecticut|CT|Ned Lamont|D|2019
+Delaware|DE|Matt Meyer|D|2025
+Florida|FL|Byron Donalds|R|new
+Georgia|GA|Keisha R. Lance Bottoms|D|new
+Hawaii|HI|Josh Green|D|2022
+Idaho|ID|Brad Little|R|2019
+Illinois|IL|JB Pritzker|D|2019
+Indiana|IN|Mike Braun|R|2025
+Iowa|IA|Rob Sand|D|new
+Kansas|KS|Cindy Holscher|D|new
+Kentucky|KY|Andy Beshear|D|2019
+Louisiana|LA|Jeff Landry|R|2024
+Maine|ME|Hannah M. Pingree|D|new
+Maryland|MD|Wes Moore|D|2023
+Massachusetts|MA|Maura Healey|D|2023
+Michigan|MI|Jocelyn Benson|D|new
+Minnesota|MN|Amy Klobuchar|D|new
+Mississippi|MS|Tate Reeves|R|2020
+Missouri|MO|Mike Kehoe|R|2025
+Montana|MT|Greg Gianforte|R|2021
+Nebraska|NE|Jim Pillen|R|2023
+Nevada|NV|Aaron Ford|D|new
+New Hampshire|NH|Kelly Ayotte|R|2025
+New Jersey|NJ|Mikie Sherrill|D|2026
+New Mexico|NM|Debra Haaland|D|new
+New York|NY|Kathy Hochul|D|2021
+North Carolina|NC|Josh Stein|D|2025
+North Dakota|ND|Kelly Armstrong|R|2024
+Ohio|OH|Amy Acton|D|new
+Oklahoma|OK|Mike Mazzei|R|new
+Oregon|OR|Tina Kotek|D|2023
+Pennsylvania|PA|Josh Shapiro|D|2023
+Rhode Island|RI|Helena Buonanno Foulkes|D|new
+South Carolina|SC|Alan Wilson|R|new
+South Dakota|SD|Larry Rhoden|R|2025
+Tennessee|TN|Marsha Blackburn|R|new
+Texas|TX|Gina Hinojosa|D|new
+Utah|UT|Spencer Cox|R|2021
+Vermont|VT|Phil Scott|R|2017
+Virginia|VA|Abigail Spanberger|D|2026
+Washington|WA|Bob Ferguson|D|2025
+West Virginia|WV|Patrick Morrisey|R|2025
+Wisconsin|WI|David Crowley|D|new
+Wyoming|WY|Eric Barlow|R|new
