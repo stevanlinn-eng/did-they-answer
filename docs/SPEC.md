@@ -1,7 +1,7 @@
-# Read Receipts: product and data spec
+# Did They Answer?: product and data spec
 
 ## What it is
-A public, open-source record of how elected officials handle constituents. Residents log a contact (email, call, web form, visit), whether and when the office replied, and how helpful it was. Each official gets a response grade. Every report shows how strong its evidence is, and every report can be challenged.
+A way to contact your elected officials, plus a public, open-source record of how elected officials handle constituents. Residents log a contact (email, call, web form, visit), whether and when the office replied, and how helpful it was. Each official gets a response grade. Every report shows how strong its evidence is, and every report can be challenged.
 
 ## First release
 Everyone taking office in January 2027: the Michigan House (110) and Senate (38), Michigan's U.S. House (13) and U.S. Senate (2) members, and all 50 governors. Outgoing officials are not included.
@@ -22,6 +22,12 @@ Everyone taking office in January 2027: the Michigan House (110) and Senate (38)
 
 Sources: Open States (state legislators), unitedstates/congress-legislators (Congress), official state sources and certified results (governors, members-elect).
 
+## Contact tool and automatic counting
+- Every profile has tap-to-call, email, web form links and office addresses.
+- **Write from the site:** sent from "Name via Did They Answer" to the office, with Reply-To set to the sender's personal tracking address. The reply is forwarded to the sender and logged automatically (Confirmed, reply time measured). No reply after 14 days counts as left on read.
+- **Send from your own email:** pre-filled with the tracking address in BCC; counted the same way.
+- **Guardrails:** real name and verified district required, 1 message per official per user per week, mass blasts throttled, message bodies not stored after delivery.
+
 ## Verification
 1. **CC-us email verification.** Each user gets a unique address (`r-xxxx@verify.<domain>`). CC it or forward your sent email; the system confirms it went to the office's official address and records the date. Forwarding the office's reply measures response time automatically. Only addresses and dates are kept; message bodies are discarded.
 2. **Screenshot proof** for calls, web forms and visits, reviewed privately by a moderator, then deleted.
@@ -40,6 +46,7 @@ Evidence levels: Confirmed and Proof reviewed count fully toward grades; Self-re
 - Every outcome is published in the moderation log. Patterns of bad-faith challenges are noted publicly.
 
 ## Grading
+Headline: **Left on Read score**, the share of counted contacts with no reply, only a form letter, or still waiting after 14 days.
 50% reply rate, 30% speed (full marks within 3 days, zero at 30 days), 20% helpfulness stars, weighted by evidence level. No grade until 3 or more weighted reports.
 
 ## Stack

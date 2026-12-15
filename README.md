@@ -1,8 +1,10 @@
-# Read Receipts
+# Did They Answer?
 
-**Find out who's leaving you on read.**
+**Who's leaving you on read?**
 
-Read Receipts is an open-source, nonpartisan public record of how elected officials handle the people they represent. Residents log a contact with an official's office (email, call, web form, visit), whether and when the office replied, and how helpful the reply was. Every official gets a response grade, and the headline number is their **left-on-read rate**.
+Did They Answer? is an open-source, nonpartisan tool to contact your elected officials, and a public record of whether they answer. Residents log a contact with an official's office (email, call, web form, visit), whether and when the office replied, and how helpful the reply was. Every official gets a grade and a shareable card, and the headline number is their **Left on Read score**: the share of contacts that never got a real reply.
+
+Write to an official right from the site and the conversation is tracked automatically: when they answer, or don't, it counts.
 
 Every report shows its receipts: how strongly it's verified. Every report can be challenged, including by the office itself.
 
